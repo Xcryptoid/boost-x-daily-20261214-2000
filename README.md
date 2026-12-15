@@ -27,15 +27,18 @@ predictable program to run while the house reads the real posts.
   It copies `POSTS.json` from the repository into the output folder.
 - `LICENSE` carries the MIT terms for this repository.
 
-## Placeholder addresses in this round
+## The real quote posts in this round
 
-The four addresses currently in `POSTS.json` are deliberate
-placeholders for round one. They keep the file in exactly the shape
-the bounty expects while the real quote posts are being prepared.
-Before the genuine submission, each placeholder is replaced with the
-address of an actual public post, and the whole list is submitted
-again. A submission naming the placeholders is expected to be
-refused at the link-checking stage, which is fine for this round.
+The four addresses currently in `POSTS.json` are the real public
+quote posts for this entry, no longer placeholders. Each one quotes
+a different recent make.fun post, was written in its own words for
+the post it answers, and carries the entrant's play code together
+with a mention of make.fun or @makefunai. The same account that
+made the four posts has also liked each make.fun post they answer.
+The whole list is submitted again as one entry, so the link check
+reads these four genuine posts and the make.fun posts behind them.
+Keeping all four posts public, and keeping those likes in place,
+is what keeps this round of the entry valid until results are out.
 
 ## Running the program
 
